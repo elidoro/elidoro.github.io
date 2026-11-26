@@ -77,6 +77,9 @@ h2 { color: var(--nacht); font-size: 1.8rem; margin: 0 0 8px; }
 .appkarte img { width: 76px; height: 76px; border-radius: 18px; flex: none; }
 .appkarte h3 { margin: 0 0 4px; color: var(--nacht); font-size: 1.2rem; }
 .appkarte p { margin: 0; color: var(--leise); font-size: 0.97rem; }
+.appkarte h3 a { color: inherit; text-decoration: none; }
+.kartenknoepfe { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin-top: 14px; }
+.mehrlink { font-weight: 600; text-decoration: none; font-size: 0.93rem; }
 .schild { display: inline-block; margin-top: 10px; font-size: 0.8rem; font-weight: 700; color: var(--meer); background: #e6f3f4; border-radius: 99px; padding: 3px 10px; }
 
 /* ---------- Werte ---------- */
@@ -105,6 +108,9 @@ h2 { color: var(--nacht); font-size: 1.8rem; margin: 0 0 8px; }
 .preis { font-size: 1.5rem; font-weight: 800; color: var(--nacht); }
 .playknopf { display: inline-block; margin-top: 14px; padding: 9px 18px; border-radius: 99px; background: var(--nacht); color: #fff; font-weight: 700; text-decoration: none; }
 .playknopf.bald { background: #e6f3f4; color: var(--meer); }
+.playknopf:hover { color: #fff; background: var(--meer); }
+.playknopf.gross { font-size: 1.12rem; padding: 13px 26px; margin-top: 18px; }
+.playknopf.klein { margin-top: 0; padding: 7px 15px; font-size: 0.92rem; white-space: nowrap; }
 .kaufinfo { margin-top: 18px; padding: 14px 16px; background: #fff8e8; border-radius: 12px; font-size: .93rem; }
 .kaufinfo h4 { margin: 0 0 6px; color: var(--nacht); }
 .kaufinfo ul { padding-left: 18px; }
