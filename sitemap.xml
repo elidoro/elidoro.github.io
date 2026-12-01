@@ -90,4 +90,31 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://elidoro.github.io/en/varkelo/datenschutz.html"/>
     <xhtml:link rel="alternate" hreflang="el" href="https://elidoro.github.io/el/varkelo/datenschutz.html"/>
   </url>
+  <url>
+    <loc>https://elidoro.github.io/sprachen/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://elidoro.github.io/sprachen/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elidoro.github.io/en/sprachen/index.html"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://elidoro.github.io/el/sprachen/index.html"/>
+  </url>
+  <url>
+    <loc>https://elidoro.github.io/en/sprachen/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://elidoro.github.io/sprachen/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elidoro.github.io/en/sprachen/index.html"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://elidoro.github.io/el/sprachen/index.html"/>
+  </url>
+  <url>
+    <loc>https://elidoro.github.io/el/sprachen/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://elidoro.github.io/sprachen/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elidoro.github.io/en/sprachen/index.html"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://elidoro.github.io/el/sprachen/index.html"/>
+  </url>
+  <url>
+    <loc>https://elidoro.github.io/pruefungen/index.html</loc>
+  </url>
+  <url>
+    <loc>https://elidoro.github.io/34f/index.html</loc>
+  </url>
+  <url>
+    <loc>https://elidoro.github.io/34f/datenschutz.html</loc>
+  </url>
 </urlset>
